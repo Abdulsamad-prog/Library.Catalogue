@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Library Catalogue</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                Library Catalogue
+            </div>
+            <nav>
+                <a href="index.html">← Back to Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-main">
+        <div class="admin-container signup-container">
+            <div class="page-header">
+                <h1>Create Account</h1>
+                <p>Register to access our library resources</p>
+            </div>
+
+            <div class="form-card">
+                <form id="signupForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" placeholder="Last Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentId">Student ID (Optional)</label>
+                        <input type="text" id="studentId" placeholder="Student ID">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the Terms of Service and Privacy Policy</label>
+                    </div>
+
+                    <button type="submit" class="add-btn">Create Account</button>
+                </form>
+                
+                <div id="message" style="display: none;"></div>
+                
+                <p style="margin-top: 1.5rem; color: var(--brown-dark);">
+                    Already have an account? <a href="index.html" style="color: var(--brown); font-weight: 600;">Login here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="admin-footer">
+        <p>© 2025 Library Catalogue • Connect with knowledge</p>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>
